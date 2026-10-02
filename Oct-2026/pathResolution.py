@@ -14,9 +14,9 @@
 
 
 
-# FileName: pathResolution_CJS.js
+# FileName: pathResolution.py
 # File Variant: Regular Python
-# File URL: 
+# File URL: https://github.com/CCRI-Cyberknights/CCMCC/blob/main/Oct-2026/pathResolution.py
 # License: MIT
 # Copyright (c) 2026 Nicholas Franciosi
 # Project URL: https://github.com/CCRI-Cyberknights/CCMCC

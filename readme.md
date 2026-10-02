@@ -9,16 +9,13 @@
 
 The following project is designed to provide monthly code examples for learning and use by students of the Community College Of Rhode Islands Cybersecurity Club.
 
-one of the exciting things about this project is not only that the example code is provided in multiple programming languages, but that all of it is prepared in a production-ready format. Ready to be imported into any codebase with minimal (if any) depencencies.
+One of the exciting things about this project is not only that example code is provided in multiple programming languages, but that all of it is prepared in a production-ready format. Ready to be imported into any codebase with minimal (if any) depencencies.
 
 ---
-
 ### Currently Supported Languages
 * Python
 * JavaScript
-* Typescript
-<<<<<<< Updated upstream
-=======
+* TypeScript
 
 ----
 
@@ -38,4 +35,6 @@ one of the exciting things about this project is not only that the example code 
 * All provided code must be as crossplatform as possible.
 * All provided code must be as heavily commented as possible.
 * All provided code must contain a unit test to proove stability.
->>>>>>> Stashed changes
+
+[License: **MIT**](https://github.com/CCRI-Cyberknights/CCMCC/blob/main/LICENSE)\
+*Copyright (c) 2026 [Nicholas Franciosi](https://www.linkedin.com/in/nicholas-franciosi-617910274/)*
