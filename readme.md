@@ -13,8 +13,29 @@ one of the exciting things about this project is not only that the example code 
 
 ---
 
-### Currently Supported implementations
+### Currently Supported Languages
 * Python
-* Python (staticly typed version)
 * JavaScript
 * Typescript
+<<<<<<< Updated upstream
+=======
+
+----
+
+### Supported Language Variants
+|       Language          |           Type           |   
+|---                      |---                       |
+| Python                  | Regular Python           | 
+| Python_ST               | Statically Typed Python  |   
+| JavaScript_CJS          | JS (Common JS)           |  
+| JavaScript_ES6          | JS (ES Module)           | 
+| TypeScript_CJS          | TS (Common JS)           | 
+| TypeScript_ES6          | TS (ES Module)           |
+
+---
+
+### Project Declarations
+* All provided code must be as crossplatform as possible.
+* All provided code must be as heavily commented as possible.
+* All provided code must contain a unit test to proove stability.
+>>>>>>> Stashed changes
