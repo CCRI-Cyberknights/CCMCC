@@ -1,3 +1,7 @@
+
+<img width="1280" height="720" alt="CCMCC" src="https://github.com/user-attachments/assets/b9484990-e26a-4cc7-871c-1b8057c9eb56" />
+
+
 # CCMCC
 # *Cyber Club Monthly Code Contribution*                                                                                
 ---
