@@ -14,9 +14,9 @@
 
 
 
-# FileName: DCcalc_ST.py
+# FileName: DCcalc.py
 # File Variant: Standard Python
-# File URL: https://github.com/CCRI-Cyberknights/CCMCC/blob/main/Nov-2026/DCcalc_ST.py
+# File URL: https://github.com/CCRI-Cyberknights/CCMCC/blob/main/Nov-2026/DCcalc.py
 # License: MIT
 # Copyright (c) 2026 Nicholas Franciosi
 # Project URL: https://github.com/CCRI-Cyberknights/CCMCC

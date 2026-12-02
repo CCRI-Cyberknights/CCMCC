@@ -16,7 +16,7 @@
 
 // FileName: DCcalc_CJS.ts
 // File Variant: CommonJS
-// File URL: https://github.com/CCRI-Cyberknights/CCMCC/blob/main/Oct-2026/pathResolution_CJS.ts
+// File URL:https://github.com/CCRI-Cyberknights/CCMCC/blob/main/Nov-2026/DCcalc_CJS.ts
 // License: MIT
 // Copyright (c) 2026 Nicholas Franciosi
 // Project URL: https://github.com/CCRI-Cyberknights/CCMCC

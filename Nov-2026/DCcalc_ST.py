@@ -15,7 +15,7 @@
 
 
 # FileName: DCcalc_ST.py
-# File Variant: Standard Python
+# File Variant: Statically Typed Python
 # File URL: https://github.com/CCRI-Cyberknights/CCMCC/blob/main/Nov-2026/DCcalc_ST.py
 # License: MIT
 # Copyright (c) 2026 Nicholas Franciosi

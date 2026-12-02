@@ -43,6 +43,8 @@ $$
 c = 2\operatorname{atan2}(\sqrt{a}, \sqrt{1-a}),
 \qquad d = R c
 $$
+
+### 
 **I know, This math is scary**... but luckily this contribution has already solved this for you!
 
 ### More of the math for nerds,

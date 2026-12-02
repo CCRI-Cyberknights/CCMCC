@@ -16,7 +16,7 @@
 
 // FileName: Coords_CJS.js
 // File Variant: CommonJS
-// File URL: https://github.com/CCRI-Cyberknights/CCMCC/blob/main/Oct-2026/pathResolution_CJS.ts
+// File URL: https://github.com/CCRI-Cyberknights/CCMCC/blob/main/Dec-2026/Coords_CJS.js
 // License: MIT
 // Copyright (c) 2026 Nicholas Franciosi
 // Project URL: https://github.com/CCRI-Cyberknights/CCMCC
