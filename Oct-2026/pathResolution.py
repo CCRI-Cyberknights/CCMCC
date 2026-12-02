@@ -68,7 +68,7 @@ def fromHereToRoot(dirname):
 #    ░█░█░█░█░░█░░░█░░░░░█░░█▀▀░▀▀█░░█░
 #    ░▀▀▀░▀░▀░▀▀▀░░▀░░░░░▀░░▀▀▀░▀▀▀░░▀░
 if __name__ == '__main__':
-    # Units Tests only Execute when file is run directly: node {filename}.js
+    # Units Tests only Execute when file is run directly: python {filename}.py
 
     # Linux OS Specific PATH
     print(fromHereToRoot('/app/src'))

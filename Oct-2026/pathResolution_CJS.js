@@ -63,7 +63,7 @@ function fromHereToRoot(dirname) {
     }
 }
 
-// Exports (Allows file to be imported from other files)
+// Exports (Allows files functions to be imported from other files)
 module.exports = { fromHereToRoot };
 
 

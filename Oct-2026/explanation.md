@@ -3,7 +3,7 @@
 Oct - 2026                                                                                   
 ---
 ---
-## Core Problem - Pathresolution
+## Core Topic - Pathresolution
 Observe the following project structure,
 
       /root
