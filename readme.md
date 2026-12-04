@@ -32,9 +32,17 @@ One of the exciting things about this project is not only that example code is p
 ---
 
 ### Project Declarations
-* All provided code must be as crossplatform as possible.
+* All provided code must be open source.
+* All provided code must be as cross-platform as possible.
 * All provided code must be as heavily commented as possible.
-* All provided code must contain a unit test to proove stability.
+* All provided code must contain a unit test to prove stability.
+* All provided code must be written in all languages supported by the project.
 
 [License: **MIT**](https://github.com/CCRI-Cyberknights/CCMCC/blob/main/LICENSE)\
 *Copyright (c) 2026 [Nicholas Franciosi](https://www.linkedin.com/in/nicholas-franciosi-617910274/)*
+
+
+### Upcoming Future Additions
+* Mega Library of all code
+* C Support
+* C++ Support
