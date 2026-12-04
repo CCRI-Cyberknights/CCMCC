@@ -50,6 +50,8 @@ def validateCoords(point: Coordinate) -> Coordinate:
 		raise TypeError("Latitude and longitude must be numbers")
 
 	latitude, longitude = point # destructuring technique for simple declaration of latitude and longitude variables.
+	if not math.isfinite(latitude) or not math.isfinite(longitude):
+		raise ValueError("Latitude and longitude must be finite numbers")
 	if not -90 <= latitude <= 90: # Validate that latitude is a finite number within the range -90 to 90 degrees.
 		raise ValueError("Latitude must be between -90 and 90 degrees")
 	if not -180 <= longitude <= 180: # Validate that longitude is a finite number within the range -180 to 180 degrees.

@@ -23,12 +23,14 @@
 
 
 
+/** @typedef {[latitude: number, longitude: number]} Coordinate */
+
 const EARTH_RADIUS_METERS = 6_371_008.8;
 
 /**
  * Validate a coordinate in [latitude, longitude] decimal degrees.
- * @param {number[]} point Coordinate pair to validate.
- * @returns {number[]} The validated coordinate pair.
+ * @param {Coordinate} point Coordinate pair to validate.
+ * @returns {Coordinate} The validated coordinate pair.
  * @throws {TypeError} If point is not a two-item array of numbers.
  * @throws {RangeError} If latitude or longitude is outside its valid range.
  */
@@ -53,8 +55,8 @@ function validateCoords(point) {
 /**
  * Calculate the great-circle distance between two latitude/longitude points.
  * Coordinates use [latitude, longitude] in decimal degrees.
- * @param {number[]} point_a First coordinate.
- * @param {number[]} point_b Second coordinate.
+ * @param {Coordinate} point_a First coordinate.
+ * @param {Coordinate} point_b Second coordinate.
  * @returns {number} Haversine distance between the points in meters.
  * @throws {TypeError} If either point is not a two-item array of numbers.
  * @throws {RangeError} If either coordinate is outside its valid range.
@@ -84,7 +86,7 @@ function getDistanceBetweenCoords(point_a, point_b) {
 /**
  * Calculate route length by summing distances between consecutive coordinates.
  * The route does not include a closing segment back to the first point.
- * @param {number[][]} coords Coordinate pairs forming the route.
+ * @param {Coordinate[]} coords Coordinate pairs forming the route.
  * @returns {number} Total route length in meters; 0 for fewer than two points.
  * @throws {TypeError} If coords is not an array or any point is malformed.
  * @throws {RangeError} If any coordinate is outside its valid range.
@@ -104,8 +106,8 @@ function getLengthOfCoordChain(coords) {
 
 /**
  * Calculate the initial bearing from one coordinate to another.
- * @param {number[]} point_a Starting coordinate.
- * @param {number[]} point_b Destination coordinate.
+ * @param {Coordinate} point_a Starting coordinate.
+ * @param {Coordinate} point_b Destination coordinate.
  * @returns {number} Initial bearing clockwise from north, in [0, 360) degrees.
  * @throws {TypeError} If either point is not a two-item array of numbers.
  * @throws {RangeError} If either coordinate is outside its valid range.
@@ -131,10 +133,10 @@ function getBearingBetweenCoords(point_a, point_b) {
 
 /**
  * Find the coordinate reached by traveling along a great circle.
- * @param {number[]} point Starting coordinate.
+ * @param {Coordinate} point Starting coordinate.
  * @param {number} bearing_degrees Direction clockwise from north, in degrees.
  * @param {number} distance_meters Travel distance in meters; must be non-negative.
- * @returns {number[]} Destination [latitude, longitude] in decimal degrees.
+ * @returns {Coordinate} Destination [latitude, longitude] in decimal degrees.
  * @throws {TypeError} If point is invalid or bearing/distance is not numeric.
  * @throws {RangeError} If point is out of range or bearing/distance is not finite or distance is negative.
  */
@@ -175,9 +177,9 @@ function getDestinationPoint(point, bearing_degrees, distance_meters) {
 
 /**
  * Calculate the geographic midpoint of two coordinates.
- * @param {number[]} point_a First coordinate.
- * @param {number[]} point_b Second coordinate.
- * @returns {number[]} Midpoint [latitude, longitude] in decimal degrees.
+ * @param {Coordinate} point_a First coordinate.
+ * @param {Coordinate} point_b Second coordinate.
+ * @returns {Coordinate} Midpoint [latitude, longitude] in decimal degrees.
  * @throws {TypeError} If either point is not a two-item array of numbers.
  * @throws {RangeError} If either coordinate is outside its valid range or the midpoint is ambiguous.
  */
@@ -203,8 +205,8 @@ function getMidpointBetweenCoords(point_a, point_b) {
 	return [latitude, longitude];
 }
 
-// Exports (Allows files functions to be imported from other files)
-module.exports = {
+// Named ES module exports.
+export {
 	EARTH_RADIUS_METERS,
 	validateCoords,
 	getDistanceBetweenCoords,
@@ -217,7 +219,8 @@ module.exports = {
 //   ░█░█░█▀█░▀█▀░▀█▀░░░▀█▀░█▀▀░█▀▀░▀█▀
 //   ░█░█░█░█░░█░░░█░░░░░█░░█▀▀░▀▀█░░█░
 //   ░▀▀▀░▀░▀░▀▀▀░░▀░░░░░▀░░▀▀▀░▀▀▀░░▀░
-if (process.argv[1] === import.meta.filename) {
+import { pathToFileURL } from 'node:url';
+if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
     //   Units Tests only Execute when file is run directly: node {filename}.js
     const point_a = [0, 0];
     const point_b = [0, 1];
